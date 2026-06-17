@@ -1,0 +1,6 @@
+{
+  "name": "Tenant Rights Organizer & Advocate Case Manager",
+  "description": "An authoritative case manager and virtual advisory portal for tenants to track eviction notices, construct repair requests, look up legal directories, and coordinate pro-bono defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
